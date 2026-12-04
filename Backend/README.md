@@ -22,5 +22,5 @@ Backend API for Zerodha trading platform clone built with Node.js and Express.
 - Environment Management: dotenv
 
 ## Backend URL
-http://zerodhaclonebackend-mwbxrlmtf-sneha-raj05s-projects.vercel.app
+[http://zerodhaclonebackend-mwbxrlmtf-sneha-raj05s-projects.vercel.app](https://zerodhaclonebackend-sigma.vercel.app/)
 
